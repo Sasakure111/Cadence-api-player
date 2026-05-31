@@ -1,0 +1,38 @@
+# ── 依赖与构建产物 ───────────────────────────────
+node_modules
+dist
+src-tauri/target
+# Tauri 自动生成
+src-tauri/gen/schemas
+
+# ── Python 缓存 ──────────────────────────────────
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ── 密钥 / 本地配置（绝不上传，用 .env.example 作模板）──
+.env
+.env.local
+backend/.env
+
+# ── 运行态 / 个人数据（应用会自行重建）──────────────
+# 听歌历史 + BPM 缓存
+*.sqlite3
+# AI 工具分组开关，缺失时回落默认值
+backend/ai_tools.json
+*.log
+
+# ── 登录凭据 ─────────────────────────────────────
+*cookie*.txt
+netease_cookie.txt
+
+# ── 与本项目无关的本地代理配置（不属于播放器）──────
+flclash/
+
+# ── 不公开的内部设计文档 ─────────────────────────
+api_Desktop_Player_项目设计文档.md
+
+# ── 系统杂物 ─────────────────────────────────────
+.DS_Store
+Thumbs.db
